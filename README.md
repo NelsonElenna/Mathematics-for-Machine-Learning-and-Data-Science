@@ -6,7 +6,7 @@ My notes and code from the *Mathematics for Machine Learning and Data Science* s
 - Real data only (see `data/README.md`). The only simulated numbers are dice rolls in notebook 11.
 - Every notebook is executed, with outputs saved, and ends with takeaways that quote what I measured, including the experiments that did not work.
 
-Author: ## Elenna Nelson Chinaemezu
+Author: **Elenna Nelson Chinaemezu**
 
 ## Contents
 
