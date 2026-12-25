@@ -6,6 +6,8 @@ My notes and code from the *Mathematics for Machine Learning and Data Science* s
 - Real data only (see `data/README.md`). The only simulated numbers are dice rolls in notebook 11.
 - Every notebook is executed, with outputs saved, and ends with takeaways that quote what I measured, including the experiments that did not work.
 
+Author: ## Elenna Nelson Chinaemezu
+
 ## Contents
 
 | Course | Notebooks |
@@ -19,7 +21,7 @@ The weeks that were not in my copy of the course files (Course 1 week 1, Course 
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/mathematics-for-machine-learning-and-data-science.git
+git clone https://github.com/NelsonElenna/mathematics-for-machine-learning-and-data-science.git
 cd mathematics-for-machine-learning-and-data-science
 pip install -r requirements.txt
 jupyter lab
